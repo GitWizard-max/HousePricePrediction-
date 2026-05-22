@@ -33,8 +33,7 @@ This project is a comprehensive machine learning solution that predicts house pr
    First, clone the project repository from GitHub:
 
    ```bash
-   git clone https://github.com/Madhavyamjala/house-price-prediction.git
-   cd house-price-prediction
+   git clone https://github.com/ShanmukhaPriya4/HousePricePrediction-.git
    ```
 
 2. **Create a Virtual Environment**
