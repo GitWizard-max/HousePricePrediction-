@@ -2,12 +2,13 @@
 
 This project is a comprehensive machine learning solution that predicts house prices based on various features. The project follows MLOps principles, including CI/CD pipelines, experiment tracking, and orchestration, to ensure efficient and reproducible workflows. It also implements software design patterns to make the codebase scalable and maintainable.
 
-## Features
+# Features
 - **Machine Learning**: Implements various ML algorithms for house price prediction.
 - **MLOps Integration**: Includes CI/CD pipelines for continuous model development and deployment.
 - **Experiment Tracking**: Utilizes MLflow to track experiments, models, and hyperparameters.
 - **Pipeline Orchestration**: ZenML is used to orchestrate and deploy ML pipelines.
 - **Design Patterns**: The code follows best practices and design patterns to ensure modularity and scalability.
+
 
 ## Tech Stack
 - **Python 3.8+**
